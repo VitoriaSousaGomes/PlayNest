@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlayNest | Jogo da velha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <div class="title">
+            <h1>Jogo da velha</h1>
+            <p>Sua vez de jogar!</p>
+        </div>
+        
+        <div id="tabuleiro">
+            <button class="casa"></button>
+            <button class="casa"></button>
+            <button class="casa"></button>
+            <button class="casa"></button>
+            <button class="casa"></button>
+            <button class="casa"></button>
+            <button class="casa"></button>
+            <button class="casa"></button>
+            <button class="casa"></button>
+        </div>
+
+        <p id="mensagem">Vez do jogador X</p>
+
+        <button id="reiniciar"> Reiniciar jogo</button>
+        <div class="jogadores">
+            <p class="Jogador1"> X - Jogador 1</p>
+            <p class="Jogador2"> O - Jogador 2</p>
+        </div>
+
+        <div class="vitoria">
+            <div class="container_vitoria">
+                <span>🏆</span>
+                <h1>Parabéns</h1>
+                <p id="resultado"></p>
+            </div>
+            <button id="novoJogo">NOVO JOGO</button>
+        </div>
+    </main>
+
+    <script src="velha.js"></script>
+</body>
+</html>
