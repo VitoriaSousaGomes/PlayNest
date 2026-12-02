@@ -13,33 +13,41 @@
             <p>Sua vez de jogar!</p>
         </div>
         
-        <div id="tabuleiro">
-            <button class="casa"></button>
-            <button class="casa"></button>
-            <button class="casa"></button>
-            <button class="casa"></button>
-            <button class="casa"></button>
-            <button class="casa"></button>
-            <button class="casa"></button>
-            <button class="casa"></button>
-            <button class="casa"></button>
+        <div id="menuJogo">
+            <h2>Qual modo de jogo você deseja escolher?</h2>
+            <button id="btnDoisJogadores"> Jogador vs. Jogador</button>
+            <button id="btnMaquina"> Jogador vs. Máquina</button>
         </div>
 
-        <p id="mensagem">Vez do jogador X</p>
-
-        <button id="reiniciar"> Reiniciar jogo</button>
-        <div class="jogadores">
-            <p class="Jogador1"> X - Jogador 1</p>
-            <p class="Jogador2"> O - Jogador 2</p>
+        <div id="areaJogo">
+            <div id="tabuleiro">
+                <button class="casa"></button>
+                <button class="casa"></button>
+                <button class="casa"></button>
+                <button class="casa"></button>
+                <button class="casa"></button>
+                <button class="casa"></button>
+                <button class="casa"></button>
+                <button class="casa"></button>
+                <button class="casa"></button>
+            </div>
+            <p id="mensagem">Vez do jogador X</p>
+            <button id="reiniciar"> Reiniciar jogo</button>
+            <div class="jogadores">
+                <p class="Jogador1"> X - Jogador 1</p>
+                <p class="Jogador2"> O - Jogador 2</p>
+            </div>
         </div>
 
         <div class="vitoria">
+            <div id="confetes"></div>
             <div class="container_vitoria">
                 <span>🏆</span>
-                <h1>Parabéns</h1>
-                <p id="resultado"></p>
-            </div>
+                <h1 id="resultado">Parabéns</h1>
+                <hr>
+                <p>Parabéns pela vitória</p>
             <button id="novoJogo">NOVO JOGO</button>
+            </div>
         </div>
     </main>
 

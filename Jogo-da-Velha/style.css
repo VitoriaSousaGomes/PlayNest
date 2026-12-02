@@ -24,6 +24,10 @@ body {
     font-size: 40px;
 }
 
+#areaJogo {
+    display: none;
+}
+
 #tabuleiro {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -70,8 +74,12 @@ body {
     border: none;
     cursor: pointer;
     font-weight: bold;
-    transition: 0.4s;
+    transition: 0.3s;
     user-select: none;
+}
+
+#reiniciar:hover {
+    transform: translateY(3px);
 }
 
 .jogadores {
@@ -88,3 +96,75 @@ body {
 .Jogador2 {
     color: #78E6BD;
 }
+
+.container_vitoria {
+    background-color: #29263F;
+    width: 380px;
+    max-width: calc(100% - 40px);
+    border-radius: 10px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    position: relative;
+    z-index: 3;
+}
+
+.vitoria {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    inset: 0;
+    backdrop-filter: blur(6px);
+    background-color:rgba(23, 21, 43, 0.65) ;
+    z-index: 1;
+}
+
+.vitoria hr {
+    width: 100%;
+    margin: 0 auto;
+    background-color: #4a4570;
+    border: none;
+    height: 2px;
+    margin-bottom: 10px;
+}
+
+#novoJogo {
+    height: 40px;
+    width: 70%;
+    margin-top: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: #7565C9;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.4s;
+    user-select: none;
+}
+
+#confetes {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.confete {
+    width: 8px;
+    height: 12px;
+    position: absolute;
+    animation: cair 3s linear;
+}
+
+
+@keyframes cair {
+    to {
+        transform: translateY(110vh) rotate(720deg);
+    }
+}
+
